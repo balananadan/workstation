@@ -58,7 +58,7 @@ resource "null_resource" "vm_manage" {
 
 data "azurerm_subnet" "default" {
   name                 = "default"
-  virtual_network_name = "not"
+  virtual_network_name = "notificati"
   resource_group_name  = "nothing"
 }
 
