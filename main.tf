@@ -12,7 +12,7 @@ terraform {
 
   backend "azurerm" {
     resource_group_name  = "nothing"
-    storage_account_name = "tfstatebala2026"
+    storage_account_name = "balatfstate20261205"
     container_name       = "tfstate"
     key                  = "workstation.tfstate"
   }
